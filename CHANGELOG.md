@@ -1,3 +1,10 @@
+## [0.2.5] - 2026-12-10
+
+### Dependencies
+- Extend PHPUnit compatibility through version 13.
+- Require Laravel Pint 1.30 or newer while retaining PHP 8.2 compatibility.
+- Resolve current compatible development dependencies in CI.
+
 ## v0.2.4 - 2026-11-23
 
 - Require an explicit Laravel authorization Gate to view or modify maintenance settings; authenticated users without the configured permission are denied by default.
